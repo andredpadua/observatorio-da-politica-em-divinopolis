@@ -1,0 +1,52 @@
+{
+ "cidade": "Divinópolis",
+ "sapl": "https://sapl.divinopolis.mg.leg.br/",
+ "legislatura": 27,
+ "cadeiras": 17,
+ "derruba": 9,
+ "votos": true,
+ "autor_parlamentar": 1,
+ "projetos": {
+  "13": "PL",
+  "17": "PL Complementar",
+  "2": "Emenda à Lei Orgânica",
+  "14": "PL do Executivo",
+  "18": "PL Complementar do Executivo",
+  "19": "Emenda à Lei Orgânica do Executivo"
+ },
+ "executivo": [
+  14,
+  18,
+  19
+ ],
+ "veto": [
+  26
+ ],
+ "aprovado": [
+  1,
+  8,
+  11
+ ],
+ "rejeitado": [
+  2,
+  12
+ ],
+ "outras": {
+  "eme": [
+   32,
+   35
+  ],
+  "ind": [
+   29
+  ],
+  "moc": [
+   31,
+   44,
+   34,
+   40
+  ],
+  "req": [
+   28
+  ]
+ }
+}
