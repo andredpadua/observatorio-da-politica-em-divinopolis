@@ -1,9 +1,32 @@
 {
  "nomes": {},
- "partidos": {},
+ "partidos": {
+  "333": "Avante",
+  "335": "Republicanos",
+  "336": "Novo",
+  "302": "Agir",
+  "330": "PP",
+  "344": "Avante",
+  "332": "Novo",
+  "340": "Solidariedade",
+  "345": "PP",
+  "329": "Republicanos"
+ },
  "bios": {},
  "fora": {},
  "titulos": {},
- "mesa": {},
- "mesa_nova": {}
+ "mesa": {
+  "330": "Presidente",
+  "336": "1º secretário"
+ },
+ "mesa_nova": {
+  "inicio": "2026-12-30",
+  "fonte": "https://www.divinopolis.mg.leg.br/institucional/noticias/nova-mesa-diretora-tomara-posse-proximo-dia-30",
+  "cargos": {
+   "330": "Presidente",
+   "343": "Vice-presidente",
+   "336": "1º secretário",
+   "340": "2º secretário"
+  }
+ }
 }
