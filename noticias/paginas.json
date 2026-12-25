@@ -1,0 +1,398 @@
+[
+ {
+  "endereco": "fio-solto-em-poste-agora-da-multa",
+  "publicada": "2026-12-24",
+  "edicao": {
+   "tag": "Câmara",
+   "titulo": "Fio solto em poste agora dá multa",
+   "resumo": "A Lei 9.833 dá 24 horas para a empresa resolver o que ameaça pedestres e motoristas, e 15 dias nos outros casos. Se nada for feito, a Prefeitura pode retirar o cabo e cobrar a conta. O autor é Welington Well.",
+   "angulo": "A empresa só é multada depois de notificada. Foto, endereço e número do poste ajudam a fiscalização a achar a responsável.",
+   "fonte": "Sistema da Câmara",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/22605",
+   "data": "2026-12-23"
+  },
+  "edicao_de": "2026-12-24",
+  "apuracao": {
+   "eixo": "Câmara",
+   "titulo": "Fio solto, loteamento e copo em evento: o que muda com as leis de dezembro",
+   "resumo": "Entre 15 e 23/12 saíram seis leis com efeito direto na cidade. Elas tratam de copo reutilizável em eventos, crédito de R$ 16,95 milhões para a saúde, drenagem em loteamentos, ligação de energia em comunidades rurais, terreno do Centro de Reabilitação e cabos nos postes.",
+   "porque": "A dos fios e a dos loteamentos criam obrigação para empresas. Quem fiscaliza é a Prefeitura.",
+   "doc": "Lei 9.833/2026",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/22605",
+   "docs": [
+    {
+     "doc": "Lei 9.829",
+     "url": "https://sapl.divinopolis.mg.leg.br/norma/22583"
+    },
+    {
+     "doc": "Lei 9.828",
+     "url": "https://sapl.divinopolis.mg.leg.br/norma/22579"
+    },
+    {
+     "doc": "Lei 9.830",
+     "url": "https://sapl.divinopolis.mg.leg.br/norma/22584"
+    },
+    {
+     "doc": "Lei 9.832",
+     "url": "https://sapl.divinopolis.mg.leg.br/norma/22604"
+    },
+    {
+     "doc": "Lei 9.826",
+     "url": "https://sapl.divinopolis.mg.leg.br/norma/22572"
+    }
+   ],
+   "data": "2026-12-23"
+  },
+  "previa": "1-wnbrbd",
+  "situacao": {
+   "projeto": "Fios soltos nos postes (PL 284/2025)",
+   "texto": "Virou a Lei 9.833, publicada em 23/12",
+   "data": "2026-12-23"
+  },
+  "fatos": [
+   {
+    "tipo": "projeto",
+    "data": "2025-12-09",
+    "texto": "O projeto é apresentado na Câmara.",
+    "url": "https://sapl.divinopolis.mg.leg.br/materia/44077"
+   }
+  ]
+ },
+ {
+  "endereco": "loteamento-novo-tera-de-provar-que-nao-vai-piorar-enchente",
+  "publicada": "2026-12-24",
+  "edicao": {
+   "tag": "Câmara",
+   "titulo": "Loteamento novo terá de provar que não vai piorar enchente",
+   "resumo": "A Lei 9.829 exige estudo de drenagem, pago pelo loteador, para aprovar projetos novos ou ampliações. Sem a prova, o projeto não passa.",
+   "angulo": "O estudo tem de ficar aberto ao público. Vizinhos de loteamento poderão conferir os números.",
+   "fonte": "Sistema da Câmara",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/22583",
+   "data": "2026-12-21"
+  },
+  "edicao_de": "2026-12-24",
+  "previa": "1-se2u4i",
+  "voto": {
+   "id": 46571,
+   "titulo": "Acrescenta o art. 16-A à Lei nº 2.429, de 29 de novembro de 1988, para estabelecer requisitos de aprovação de loteamentos destinados à prevenção do agravamento de…",
+   "data": "2026-12-03",
+   "veto": false,
+   "resultado": "Aprovado",
+   "votos": {
+    "S": [
+     "Anderson da Academia",
+     "Breno Junior",
+     "Dr. Delano",
+     "Hilton de Aguiar",
+     "Josafá",
+     "Kell Silva",
+     "Matheus Dias",
+     "Ney Burguer",
+     "Rodyson do Zé Milton",
+     "Vitor Costa",
+     "Walmir Ribeiro",
+     "Washington Moreira",
+     "Welington Well"
+    ],
+    "X": [
+     "Flávio Marra",
+     "Israel da Farmácia",
+     "Wesley Jarbas"
+    ]
+   }
+  },
+  "situacao": {
+   "projeto": "Drenagem em loteamentos (PL 180/2026)",
+   "texto": "Virou a Lei 9.829, publicada em 21/12",
+   "data": "2026-12-21"
+  },
+  "fatos": [
+   {
+    "tipo": "projeto",
+    "data": "2026-11-23",
+    "texto": "O projeto é apresentado na Câmara.",
+    "url": "https://sapl.divinopolis.mg.leg.br/materia/46571"
+   }
+  ]
+ },
+ {
+  "endereco": "lixo-da-noite-e-recolhido-as-16h-hoje-e-no-dia-31",
+  "publicada": "2026-12-24",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Lixo da noite é recolhido às 16h hoje e no dia 31",
+   "resumo": "Não há coleta em 25/12 nem em 1º/1. Os postos de saúde fecham em 24, 25 e 31/12 e em 1º/1. Os ônibus rodam normalmente em 24 e 31/12.",
+   "angulo": "Vale pôr o lixo para fora mais cedo: a próxima coleta só vem depois do feriado.",
+   "fonte": "Prefeitura de Divinópolis",
+   "url": "https://www.divinopolis.mg.gov.br/portal/noticias/0/3/29697/prefeitura-divulga-funcionamento-dos-servicos-publicos-durante-o-natal-e-ano-novo/",
+   "data": "2026-12-22",
+   "img": "https://www.divinopolis.mg.gov.br/fotos/f6367dc8f484784621dd3d7db117e8b3.jpg",
+   "credito": "Prefeitura de Divinópolis"
+  },
+  "edicao_de": "2026-12-24",
+  "previa": "1-pf1ge7",
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2026-12-31",
+    "texto": "Coleta de lixo noturna antecipada para as 16h. Não há coleta em 1º de janeiro.",
+    "url": "https://www.divinopolis.mg.gov.br/portal/noticias/0/3/29697/prefeitura-divulga-funcionamento-dos-servicos-publicos-durante-o-natal-e-ano-novo/"
+   },
+   {
+    "tipo": "prefeitura",
+    "data": "2026-12-22",
+    "texto": "Serviços no Natal e no Ano-Novo",
+    "url": "https://www.divinopolis.mg.gov.br/portal/noticias/0/3/29697/prefeitura-divulga-funcionamento-dos-servicos-publicos-durante-o-natal-e-ano-novo/"
+   }
+  ]
+ },
+ {
+  "endereco": "prefeitura-repudia-ataque-a-tiros-no-lagoa-dos-mandarins",
+  "publicada": "2026-12-24",
+  "edicao": {
+   "tag": "Prefeitura",
+   "titulo": "Prefeitura repudia ataque a tiros no Lagoa dos Mandarins",
+   "resumo": "Uma criança de 2 anos e três adolescentes foram feridos na noite de 22/12. Segundo a Polícia Militar, não corriam risco de morte. Um suspeito de passar a localização das vítimas foi preso, e a Polícia Civil investiga.",
+   "angulo": "A motivação não está definida. A prisão é de suspeito, sem julgamento.",
+   "fonte": "Prefeitura de Divinópolis",
+   "url": "https://www.divinopolis.mg.gov.br/portal/noticias/0/3/29699/nota-de-repudio-a-violencia-e-de-solidariedade-as-vitimas/",
+   "data": "2026-12-23"
+  },
+  "edicao_de": "2026-12-24",
+  "previa": "1-b5c6dp",
+  "fatos": [
+   {
+    "tipo": "prefeitura",
+    "data": "2026-12-23",
+    "texto": "Nota sobre o ataque no Lagoa dos Mandarins",
+    "url": "https://www.divinopolis.mg.gov.br/portal/noticias/0/3/29699/nota-de-repudio-a-violencia-e-de-solidariedade-as-vitimas/"
+   }
+  ]
+ },
+ {
+  "endereco": "mais-de-mil-acolhimentos-de-pessoas-em-situacao-de-rua",
+  "publicada": "2026-12-24",
+  "edicao": {
+   "tag": "Prefeitura",
+   "titulo": "Mais de mil acolhimentos de pessoas em situação de rua",
+   "resumo": "O balanço da Prefeitura soma cerca de 500 pessoas abordadas e mais de 9 mil atendimentos de higiene e alimentação.",
+   "angulo": "O número mede atendimento. Falta saber quantas pessoas saíram da rua.",
+   "fonte": "Prefeitura de Divinópolis",
+   "url": "https://www.divinopolis.mg.gov.br/portal/noticias/0/3/29698/jantar-natal-alem-das-ruas-promove-acolhimento-dignidade-e-fortalecimento-de-vinculos/",
+   "data": "2026-12-23",
+   "img": "https://www.divinopolis.mg.gov.br/fotos/d69c840c14a288a968bac36ec4080853.jpg",
+   "credito": "Prefeitura de Divinópolis"
+  },
+  "edicao_de": "2026-12-24",
+  "previa": "1-1gwdfnf",
+  "fatos": []
+ },
+ {
+  "endereco": "furto-deixa-quadra-do-vila-das-roseiras-no-escuro",
+  "publicada": "2026-12-24",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Furto deixa quadra do Vila das Roseiras no escuro",
+   "resumo": "O conserto da iluminação começa em 28/12.",
+   "angulo": "O material furtado é pago duas vezes pela cidade.",
+   "fonte": "Prefeitura de Divinópolis",
+   "url": "https://www.divinopolis.mg.gov.br/portal/noticias/0/3/29696/apos-furto-de-materiais-eletricos-prefeitura-realizara-recuperacao-da-iluminacao-da-quadra-do-vila-das-roseiras/",
+   "data": "2026-12-22"
+  },
+  "edicao_de": "2026-12-24",
+  "previa": "1-172hab9",
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2026-12-28",
+    "texto": "Começa o conserto da iluminação da quadra do Vila das Roseiras.",
+    "url": "https://www.divinopolis.mg.gov.br/portal/noticias/0/3/29696/apos-furto-de-materiais-eletricos-prefeitura-realizara-recuperacao-da-iluminacao-da-quadra-do-vila-das-roseiras/"
+   }
+  ]
+ },
+ {
+  "endereco": "camara-estuda-trocar-o-papel-por-processo-eletronico",
+  "publicada": "2026-12-24",
+  "edicao": {
+   "tag": "Câmara",
+   "titulo": "Câmara estuda trocar o papel por processo eletrônico",
+   "resumo": "O presidente Israel da Farmácia (PP) autorizou estudos para adotar o SEI, sistema usado em órgãos federais.",
+   "angulo": "Processo digital facilita o acompanhamento de fora, se a consulta for aberta a qualquer pessoa.",
+   "fonte": "Câmara de Divinópolis",
+   "url": "https://www.divinopolis.mg.leg.br/institucional/noticias/presidente-autoriza-estudos-para-implantacao-do-sei-e-projeta-camara-de-divinopolis-para-uma-nova-era-digital",
+   "data": "2026-12-22"
+  },
+  "edicao_de": "2026-12-24",
+  "previa": "1-1apuedv",
+  "fatos": []
+ },
+ {
+  "endereco": "prefeitura-suspende-pagamentos-depois-de-tentativa-de-golpe",
+  "publicada": "2026-12-22",
+  "edicao": {
+   "tag": "Prefeitura",
+   "titulo": "Prefeitura suspende pagamentos depois de tentativa de golpe",
+   "resumo": "O Banco do Brasil avisou o município em 21/12, e as chaves de quem autoriza pagamentos foram bloqueadas. A previsão era retomar no dia seguinte.",
+   "angulo": "O bloqueio protegeu o dinheiro, mas pegou fornecedores na semana do Natal.",
+   "fonte": "Prefeitura de Divinópolis",
+   "url": "https://www.divinopolis.mg.gov.br/portal/noticias/0/3/29685/tentativa-de-golpe-provoca-suspensao-de-pagamentos-na-prefeitura-de-divinopolis/",
+   "data": "2026-12-21",
+   "img": "https://www.divinopolis.mg.gov.br/fotos/1c09d2bfddd857283fd0805e92d37267.jpg"
+  },
+  "edicao_de": "2026-12-22",
+  "previa": "1-1otmftz",
+  "fatos": [
+   {
+    "tipo": "prefeitura",
+    "data": "2026-12-21",
+    "texto": "Pagamentos suspensos",
+    "url": "https://www.divinopolis.mg.gov.br/portal/noticias/0/3/29685/tentativa-de-golpe-provoca-suspensao-de-pagamentos-na-prefeitura-de-divinopolis/"
+   }
+  ]
+ },
+ {
+  "endereco": "guarda-municipal-pode-ser-votada-em-30-12",
+  "publicada": "2026-12-22",
+  "edicao": {
+   "tag": "Câmara",
+   "titulo": "Guarda Municipal pode ser votada em 30/12",
+   "resumo": "O projeto 100/2026 prevê 36 vagas, salário inicial de R$ 2.572 e custo de R$ 4 milhões por ano. O concurso sairia em março de 2027, com a Guarda nas ruas em maio de 2028.",
+   "angulo": "A cidade assume uma despesa fixa por décadas. O resultado depende de como a Guarda vai atuar com a Polícia Militar.",
+   "fonte": "Câmara de Divinópolis",
+   "url": "https://www.divinopolis.mg.leg.br/institucional/noticias/implantacao-da-guarda-municipal-em-divinopolis-e-discutida-em-audiencia-publica-na-camara",
+   "data": "2026-12-15",
+   "img": "https://www.divinopolis.mg.leg.br/institucional/noticias/implantacao-da-guarda-municipal-em-divinopolis-e-discutida-em-audiencia-publica-na-camara/@@images/65730cf3-7e55-4b9d-a9f3-7ee4377a56e9.png",
+   "credito": "Câmara de Divinópolis"
+  },
+  "edicao_de": "2026-12-22",
+  "previa": "1-ofkgwv",
+  "situacao": {
+   "projeto": "Guarda Municipal (PL EM 100/2026)",
+   "texto": "Votação esperada para 30/12, em reunião extraordinária",
+   "data": "2026-12-15"
+  },
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2027-03-01",
+    "texto": "Mês previsto para o edital do concurso da Guarda Municipal.",
+    "url": "https://www.divinopolis.mg.leg.br/institucional/noticias/implantacao-da-guarda-municipal-em-divinopolis-e-discutida-em-audiencia-publica-na-camara"
+   }
+  ]
+ },
+ {
+  "endereco": "orcamento-de-2027-passa-por-12-a-1",
+  "publicada": "2026-12-22",
+  "edicao": {
+   "tag": "Câmara",
+   "titulo": "Orçamento de 2027 passa por 12 a 1",
+   "resumo": "A Câmara analisou mais de 64 propostas na última reunião do ano, em 15/12. Entre elas, R$ 16,95 milhões a mais para a saúde. Quatro emendas ao orçamento caíram.",
+   "angulo": "O voto de cada vereador está na aba Câmara.",
+   "fonte": "Câmara de Divinópolis",
+   "url": "https://www.divinopolis.mg.leg.br/institucional/noticias/vereadores-aprovam-loa-2027-e-entram-de-recesso-parlamentar",
+   "data": "2026-12-15",
+   "img": "https://www.divinopolis.mg.leg.br/institucional/noticias/vereadores-aprovam-loa-2027-e-entram-de-recesso-parlamentar/@@images/8b6ad6bb-c821-4dc7-ab10-511e0d0d716b.jpeg",
+   "credito": "Câmara de Divinópolis"
+  },
+  "edicao_de": "2026-12-22",
+  "previa": "1-ripil7",
+  "situacao": {
+   "projeto": "Transporte escolar (PL 175/2026)",
+   "texto": "Votado em 15/12",
+   "data": "2026-12-15"
+  },
+  "fatos": []
+ },
+ {
+  "endereco": "ministerio-da-saude-conclui-investigacao-sobre-lesoes-na-pele",
+  "publicada": "2026-12-22",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Ministério da Saúde conclui investigação sobre lesões na pele",
+   "resumo": "Em nove dias, a equipe ouviu pessoas com sintomas de sarna (escabiose) e coletou mariposas para saber se há outra causa.",
+   "angulo": "O relatório dirá o que causou os casos e o que a cidade precisa mudar.",
+   "fonte": "Prefeitura de Divinópolis",
+   "url": "https://www.divinopolis.mg.gov.br/portal/noticias/0/3/29692/ministerio-da-saude-conclui-trabalho-de-campo-de-investigacao-epidemiologica-em-divinopolis/",
+   "data": "2026-12-22",
+   "img": "https://www.divinopolis.mg.gov.br/fotos/703878a8fa740788f3e7427a3bca0a2d.jpg",
+   "foco": "inteira"
+  },
+  "edicao_de": "2026-12-22",
+  "previa": "1-ero4if",
+  "fatos": []
+ },
+ {
+  "endereco": "obra-do-posto-de-santo-antonio-dos-campos-volta-em-4-de-janeiro",
+  "publicada": "2026-12-22",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Obra do posto de Santo Antônio dos Campos volta em 4 de janeiro",
+   "resumo": "A construtora parou para o recesso de fim de ano. A Prefeitura também avisou que cinco obras param de 22/12 a 3/1.",
+   "angulo": "É a chance de conferir, em janeiro, se o cronograma foi mantido.",
+   "fonte": "Prefeitura de Divinópolis",
+   "url": "https://www.divinopolis.mg.gov.br/portal/noticias/0/3/29683/obras-da-ubs-de-santo-antonio-dos-campos-serao-retomadas-em-4-de-janeiro/",
+   "data": "2026-12-21",
+   "img": "https://www.divinopolis.mg.gov.br/fotos/e4cb4164fb94e761f5026d6081297f6c.jpg"
+  },
+  "edicao_de": "2026-12-22",
+  "previa": "1-1cj32w2",
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2027-01-04",
+    "texto": "Volta da obra do posto de saúde de Santo Antônio dos Campos.",
+    "url": "https://www.divinopolis.mg.gov.br/portal/noticias/0/3/29683/obras-da-ubs-de-santo-antonio-dos-campos-serao-retomadas-em-4-de-janeiro/"
+   }
+  ]
+ },
+ {
+  "endereco": "formula-nutricional-volta-a-ser-entregue",
+  "publicada": "2026-12-22",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Fórmula nutricional volta a ser entregue",
+   "resumo": "O Isosource Junior pode ser retirado na Farmácia Complementar, das 8h às 13h, com receita válida. A entrega parou porque a empresa anterior descumpriu o contrato.",
+   "angulo": "É alimento de criança em tratamento: a falta não pode esperar nova licitação.",
+   "fonte": "Prefeitura de Divinópolis",
+   "url": "https://www.divinopolis.mg.gov.br/portal/noticias/0/3/29689/prefeitura-de-divinopolis-restabelece-fornecimento-de-formula-nutricional/",
+   "data": "2026-12-22",
+   "img": "https://www.divinopolis.mg.gov.br/fotos/111bd0a0e089ce612b39cf7292e4584c.jpg"
+  },
+  "edicao_de": "2026-12-22",
+  "previa": "1-8xpemn",
+  "fatos": []
+ },
+ {
+  "endereco": "prefeitura-publicou-r-33-8-milhoes-em-compras-metade-em-obras",
+  "publicada": "2026-12-24",
+  "apuracao": {
+   "eixo": "Dinheiro público",
+   "titulo": "Prefeitura publicou R$ 33,8 milhões em compras, metade em obras",
+   "resumo": "Foram 53 licitações e contratações de 4/11 a 24/12. Asfalto, drenagem e zeladoria das escolas estão entre as maiores.",
+   "porque": "Parte é registro de preço, que funciona como limite de gasto.",
+   "doc": "Compras da Prefeitura no PNCP",
+   "url": "https://pncp.gov.br/app/editais?q=&orgaos=18291351000164",
+   "docs": [],
+   "data": "2026-12-24"
+  },
+  "previa": "1-1hw6d26",
+  "fatos": []
+ },
+ {
+  "endereco": "vereadores-se-dividiram-em-23-projetos-desde-2025",
+  "publicada": "2026-12-22",
+  "apuracao": {
+   "eixo": "Câmara",
+   "titulo": "Vereadores se dividiram em 23 projetos desde 2025",
+   "resumo": "A votação mais apertada foi a da reforma da previdência dos servidores, aprovada por 11 a 5 em 7/7.",
+   "porque": "Conta feita pelo observatório com as votações nominais do sistema da Câmara.",
+   "doc": "Sistema da Câmara (SAPL)",
+   "url": "https://sapl.divinopolis.mg.leg.br/materia/45244",
+   "docs": [],
+   "data": "2026-12-22"
+  },
+  "previa": "1-1p8oyan",
+  "sem_ligacao": true,
+  "fatos": []
+ }
+]

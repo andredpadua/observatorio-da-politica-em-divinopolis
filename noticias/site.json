@@ -1,0 +1,15 @@
+{
+ "nome": "Observatório da Política em Divinópolis",
+ "url": "https://andredpadua.github.io/observatorio-da-politica-em-divinopolis/",
+ "de": "de Divinópolis",
+ "dados": "CIDADE",
+ "materia": "https://sapl.divinopolis.mg.leg.br/materia/",
+ "veto": "da prefeita",
+ "retirar": true,
+ "ilustracao": "Ilustração de Divinópolis",
+ "escuro": [
+  696,
+  912
+ ],
+ "largura": 1200
+}
