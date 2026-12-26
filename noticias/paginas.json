@@ -394,5 +394,96 @@
   "previa": "1-1p8oyan",
   "sem_ligacao": true,
   "fatos": []
+ },
+ {
+  "endereco": "ladroes-levam-computador-e-impressora-do-restaurante-popular",
+  "publicada": "2026-12-26",
+  "edicao": {
+   "tag": "Prefeitura",
+   "titulo": "Ladrões levam computador e impressora do Restaurante Popular",
+   "resumo": "O furto foi na madrugada de 25/12. A Prefeitura registrou a ocorrência e pediu investigação.",
+   "angulo": "É o segundo furto em prédio público divulgado na semana, depois da fiação da quadra do Vila das Roseiras.",
+   "fonte": "Prefeitura de Divinópolis",
+   "url": "https://www.divinopolis.mg.gov.br/portal/noticias/0/3/29701/prefeitura-de-divinopolis-lamenta-arrombamento-e-furto-no-restaurante-popular/",
+   "data": "2026-12-25",
+   "img": "https://www.divinopolis.mg.gov.br/fotos/5cb03ee50e76ff975c6029cf8639dff8.jpg",
+   "credito": "Prefeitura de Divinópolis"
+  },
+  "edicao_de": "2026-12-26",
+  "fatos": [
+   {
+    "tipo": "prefeitura",
+    "data": "2026-12-25",
+    "texto": "Furto no Restaurante Popular",
+    "url": "https://www.divinopolis.mg.gov.br/portal/noticias/0/3/29701/prefeitura-de-divinopolis-lamenta-arrombamento-e-furto-no-restaurante-popular/"
+   }
+  ],
+  "previa": "1-1e68arg"
+ },
+ {
+  "endereco": "entrar-no-lago-das-roseiras-e-perigoso-ha-peixe-que-morde",
+  "publicada": "2026-12-26",
+  "edicao": {
+   "tag": "Demandas da população",
+   "titulo": "Entrar no Lago das Roseiras é perigoso: há peixe que morde",
+   "resumo": "A Prefeitura pede que ninguém ponha nem os pés na água, por causa das pirambebas, da família das piranhas. Crianças e animais devem ficar longe da margem.",
+   "angulo": "O calor aumenta a tentação de nadar. Se houver mordida, lave com água limpa, pressione com pano e ligue 192 em caso grave.",
+   "fonte": "O Tempo",
+   "url": "https://www.otempo.com.br/cidades/2026/12/24/peixes-da-familia-das-piranhas-geram-alerta-em-lago-no-interior-de-minas-gerais",
+   "data": "2026-12-24"
+  },
+  "edicao_de": "2026-12-26",
+  "fatos": [],
+  "previa": "1-hiysuo"
+ },
+ {
+  "endereco": "camara-passa-de-17-para-19-vereadores-em-2029",
+  "publicada": "2026-12-26",
+  "edicao": {
+   "tag": "Câmara",
+   "titulo": "Câmara passa de 17 para 19 vereadores em 2029",
+   "resumo": "A mudança foi promulgada em março. Uma lei de janeiro já fixou o salário da próxima legislatura em R$ 17.387,30 por mês.",
+   "angulo": "As duas novas cadeiras custam cerca de R$ 417 mil por ano só em salário, sem o 13º (cálculo do observatório). Entram na eleição de 2028.",
+   "fonte": "Agora Com Você",
+   "url": "https://agoracomvoce.com.br/noticia/camara-de-divinopolis-tem-ano-marcado-por-projetos-polemicos",
+   "data": "2026-12-24"
+  },
+  "edicao_de": "2026-12-26",
+  "fatos": [],
+  "previa": "1-1ur55mn"
+ },
+ {
+  "endereco": "rede-de-atencao-a-gestantes-e-bebes-passa-por-nova-avaliacao",
+  "publicada": "2026-12-26",
+  "edicao": {
+   "tag": "Prefeitura",
+   "titulo": "Rede de atenção a gestantes e bebês passa por nova avaliação",
+   "resumo": "A Secretaria de Saúde reuniu em dezembro as equipes do Bem Nascer e a maternidade do São João de Deus. Cada área vai montar um plano para corrigir falhas.",
+   "angulo": "A divulgação não traz os resultados. Publicar os números deixaria claro onde o atendimento falha.",
+   "fonte": "Prefeitura de Divinópolis",
+   "url": "https://www.divinopolis.mg.gov.br/portal/noticias/0/3/29700/prefeitura-realiza-segunda-reuniao-de-monitoramento-da-linha-de-cuidado-materno-infantil-bem-nascer/",
+   "data": "2026-12-23",
+   "img": "https://www.divinopolis.mg.gov.br/fotos/64d9a5a110706e2cd7bdaeb546cbcd77.jpg",
+   "credito": "Prefeitura de Divinópolis"
+  },
+  "edicao_de": "2026-12-26",
+  "fatos": [],
+  "previa": "1-6tw979"
+ },
+ {
+  "endereco": "prefeitura-publicou-r-32-3-milhoes-em-compras-metade-em-obras",
+  "publicada": "2026-12-26",
+  "apuracao": {
+   "eixo": "Dinheiro público",
+   "titulo": "Prefeitura publicou R$ 32,3 milhões em compras, metade em obras",
+   "resumo": "Foram 46 licitações e contratações de 6/11 a 26/12. Asfalto, drenagem e zeladoria das escolas estão entre as maiores.",
+   "porque": "Parte é registro de preço, que funciona como limite de gasto.",
+   "doc": "Compras da Prefeitura no PNCP",
+   "url": "https://pncp.gov.br/app/editais?q=&orgaos=18291351000164",
+   "docs": [],
+   "data": "2026-12-26"
+  },
+  "fatos": [],
+  "previa": "1-ccibgs"
  }
 ]
