@@ -501,5 +501,100 @@
   "edicao_de": "2026-12-26",
   "fatos": [],
   "previa": "1-14pdpb7"
+ },
+ {
+  "endereco": "covid-sobe-no-fim-do-ano-e-suspeitas-de-mpox-dobram",
+  "publicada": "2026-12-27",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Covid sobe no fim do ano, e suspeitas de mpox dobram",
+   "resumo": "Foram 1.113 casos de Covid em novembro e 467 em dezembro, até o dia 23. A mpox tem cinco casos confirmados e dez em investigação; eram cinco no dia 18.",
+   "angulo": "O boletim não traz mortes nem internações, então não mostra a gravidade. Com sintomas, vale usar máscara e conferir a vacina.",
+   "fonte": "Portal G37",
+   "url": "https://portalg37.com.br/divinopolis/divinopolis-chega-a-1-789-casos-confirmados-de-covid-19-em-2026-e-dobra-numero-de-notificacoes-de-mpox-em-investigacao/",
+   "data": "2026-12-24",
+   "img": "https://portalg37.com.br/wp-content/uploads/2026/12/Boletim-Epidemiologico-de-Divinopolis-3-820x461.png",
+   "credito": "Portal G37",
+   "foco": "inteira"
+  },
+  "edicao_de": "2026-12-27",
+  "fatos": [],
+  "previa": "1-e84tbr"
+ },
+ {
+  "endereco": "guarda-municipal-vereador-quer-exigir-so-o-ensino-medio",
+  "publicada": "2026-12-27",
+  "edicao": {
+   "tag": "Câmara",
+   "titulo": "Guarda Municipal: vereador quer exigir só o ensino médio",
+   "resumo": "A emenda de Flávio Marra troca a exigência de curso superior no projeto que cria 36 cargos. O salário inicial é de R$ 2,7 mil, e a Prefeitura calcula custo de R$ 4 milhões por ano.",
+   "angulo": "A votação é esperada para 30 de dezembro. Pelo cronograma da prefeita, os agentes só chegam às ruas em junho de 2028.",
+   "fonte": "BH 24 Horas",
+   "url": "https://bh24horas.com.br/noticias/brasil/emenda-na-camara-propoe-ensino-medio-como-requisito-para-concurso-da-guarda-municipal-de-divinopolis/",
+   "data": "2026-12-15"
+  },
+  "edicao_de": "2026-12-27",
+  "situacao": {
+   "projeto": "Guarda Municipal (PL EM 100/2026)",
+   "texto": "Votação esperada para 30/12, com emenda que troca o curso superior por ensino médio",
+   "data": "2026-12-15"
+  },
+  "fatos": [],
+  "previa": "1-1pk9q9x"
+ },
+ {
+  "endereco": "pm-identifica-suspeito-do-ataque-no-lagoa-dos-mandarins",
+  "publicada": "2026-12-27",
+  "edicao": {
+   "tag": "Prefeitura",
+   "titulo": "PM identifica suspeito do ataque no Lagoa dos Mandarins",
+   "resumo": "É um homem de 23 anos, que ainda não havia sido encontrado em 24/12. A criança ferida estava na UTI do Hospital São João de Deus. A polícia trabalha com a hipótese de vingança.",
+   "angulo": "O caso está com a Polícia Civil, e o homem é suspeito, sem julgamento. Informações podem ser dadas sem se identificar, no 181.",
+   "fonte": "Divinews",
+   "url": "https://divinews.com/2026/12/24/pm-identifica-suspeito-de-atirar-em-adolescentes-e-crianca-de-3-anos-em-divinopolis/",
+   "data": "2026-12-24"
+  },
+  "edicao_de": "2026-12-27",
+  "fatos": [],
+  "previa": "1-nl8n0o"
+ },
+ {
+  "endereco": "poste-apagado-semaforo-animal-solto-para-onde-ligar",
+  "publicada": "2026-12-27",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Poste apagado, semáforo, animal solto: para onde ligar",
+   "resumo": "Iluminação: 0800 002 1742. Trânsito: 153. Defesa Civil: (37) 3229-6625. Farmácia Central: (37) 3229-6860. Animal de grande porte na rua: (37) 3229-6669.",
+   "angulo": "Pedidos de limpeza e serviços urbanos entram pelo aplicativo da Prefeitura. Guarde o número do protocolo para cobrar.",
+   "fonte": "Portal G37",
+   "url": "https://portalg37.com.br/divinopolis/divinopolis-divulga-telefones-e-canais-de-atendimento-para-solicitar-servicos-publicos-e-registrar-denuncias/",
+   "data": "2026-12-23"
+  },
+  "edicao_de": "2026-12-27",
+  "fatos": [
+   {
+    "tipo": "prefeitura",
+    "data": "2026-12-23",
+    "texto": "Telefones para pedir serviços",
+    "url": "https://portalg37.com.br/divinopolis/divinopolis-divulga-telefones-e-canais-de-atendimento-para-solicitar-servicos-publicos-e-registrar-denuncias/"
+   }
+  ],
+  "previa": "1-hpvkvn"
+ },
+ {
+  "endereco": "prefeitura-publicou-r-31-1-milhoes-em-compras-metade-em-obras",
+  "publicada": "2026-12-27",
+  "apuracao": {
+   "eixo": "Dinheiro público",
+   "titulo": "Prefeitura publicou R$ 31,1 milhões em compras, metade em obras",
+   "resumo": "Foram 41 licitações e contratações de 7/11 a 27/12. Asfalto, drenagem e zeladoria das escolas estão entre as maiores.",
+   "porque": "Parte é registro de preço, que funciona como limite de gasto.",
+   "doc": "Compras da Prefeitura no PNCP",
+   "url": "https://pncp.gov.br/app/editais?q=&orgaos=18291351000164",
+   "docs": [],
+   "data": "2026-12-27"
+  },
+  "fatos": [],
+  "previa": "1-1sgnydn"
  }
 ]
