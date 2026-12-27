@@ -556,7 +556,8 @@
   },
   "edicao_de": "2026-12-27",
   "fatos": [],
-  "previa": "1-nl8n0o"
+  "previa": "1-nl8n0o",
+  "retirada": "auto"
  },
  {
   "endereco": "poste-apagado-semaforo-animal-solto-para-onde-ligar",
@@ -596,5 +597,53 @@
   },
   "fatos": [],
   "previa": "1-1sgnydn"
+ },
+ {
+  "endereco": "virada-tem-festas-em-clubes-com-show-de-cleitinho-em-uma-delas",
+  "publicada": "2026-12-27",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Virada tem festas em clubes, com show de Cleitinho em uma delas",
+   "resumo": "O governador eleito canta na quinta, 31, no Estrela do Oeste Clube, com ingresso a partir de R$ 80. O Divinópolis Clube anuncia queima de fogos na sede campestre, e quem não é sócio paga a partir de R$ 120.",
+   "angulo": "Cleitinho Azevedo (Republicanos) toma posse seis dias depois, em 6 de janeiro. Até 9/12, o clube e a produtora não tinham esclarecido se ele recebe cachê, segundo o NC News.",
+   "fonte": "Plox",
+   "url": "https://plox.com.br/noticia/27/12/2026/governador-eleito-cleitinho-fara-show-no-reveillon-2027-em-divinopolis",
+   "data": "2026-12-27"
+  },
+  "edicao_de": "2026-12-27",
+  "fatos": [],
+  "previa": "1-1s3lcz6"
+ },
+ {
+  "endereco": "bancos-fecham-de-quinta-ate-domingo",
+  "publicada": "2026-12-27",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Bancos fecham de quinta até domingo",
+   "resumo": "As agências não abrem de 31 de dezembro a 3 de janeiro. O atendimento presencial volta na segunda, dia 4. O Pix funciona todos os dias.",
+   "angulo": "Quarta, dia 30, é o último dia do ano para resolver algo no balcão.",
+   "fonte": "BHAZ",
+   "url": "https://bhaz.com.br/noticias/brasil/bancos-terao-horario-especial-no-fim-de-ano-veja-quando-as-agencias-abrem-e-fecham/",
+   "data": "2026-12-22"
+  },
+  "edicao_de": "2026-12-27",
+  "fatos": [],
+  "previa": "1-1rzlnzd"
+ },
+ {
+  "endereco": "pm-identifica-suspeito-do-ataque-no-lagoa-dos-mandarins-2026-12-27",
+  "publicada": "2026-12-27",
+  "edicao": {
+   "tag": "Prefeitura",
+   "titulo": "PM identifica suspeito do ataque no Lagoa dos Mandarins",
+   "resumo": "É um homem de 23 anos, que a polícia ainda procura. Depoimentos de vítimas e testemunhas levaram a Polícia Militar à hipótese de vingança. A criança ferida continua na UTI do Hospital São João de Deus.",
+   "angulo": "O caso está com a Polícia Civil, e o homem é suspeito, sem julgamento. Informações podem ser dadas sem se identificar, no 181.",
+   "fonte": "Divinews",
+   "url": "https://divinews.com/2026/12/27/vinganca-por-desavenca-anterior-pode-ter-motivado-tiros-contra-crianca-e-adolescentes-em-divinopolis/",
+   "data": "2026-12-27"
+  },
+  "edicao_de": "2026-12-27",
+  "fatos": [],
+  "previa": "1-nl8n0o"
  }
 ]
