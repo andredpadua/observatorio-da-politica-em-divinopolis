@@ -700,7 +700,7 @@
    "tag": "Demandas da população",
    "titulo": "Dois homicídios em menos de 24 horas",
    "resumo": "Um jovem de 23 anos foi morto no Danilo Passos I na noite de sábado, e um homem no Grajaú na noite de domingo. A PM identificou um suspeito no primeiro caso. Não há confirmação de ligação entre os crimes.",
-   "angulo": "A imprensa local conta 35 homicídios no ano. O número ainda depende da estatística oficial.",
+   "angulo": "Hoje, a PM informou que identificou dois suspeitos da morte no Grajaú, que seguem foragidos, segundo o DiviNews. A motivação não foi divulgada.",
    "fonte": "Portal G37",
    "url": "https://portalg37.com.br/policia/homem-e-assassinado-com-mais-de-15-tiros-no-bairro-grajau-e-divinopolis-registra-segundo-homicidio-em-menos-de-24-horas/",
    "data": "2026-12-27"
@@ -778,5 +778,70 @@
   "edicao_de": "2026-12-28",
   "fatos": [],
   "previa": "1-1of5vdd"
+ },
+ {
+  "endereco": "conselho-sugere-passagem-de-onibus-a-r-8-30",
+  "publicada": "2026-12-28",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Conselho sugere passagem de ônibus a R$ 8,30",
+   "resumo": "O Comutran, conselho municipal de trânsito, aprovou a proposta hoje. A passagem custa R$ 6 em dinheiro e R$ 5,50 no cartão, e as duas passariam ao mesmo valor. A decisão é da prefeita Janete Aparecida (Avante), que já chamou o reajuste de inevitável.",
+   "angulo": "A alta seria de 38% em dinheiro e de 51% no cartão. O representante dos trabalhadores no conselho apoiou a proposta, mas alertou que parte dos moradores pode não conseguir pagar.",
+   "fonte": "Portal G37",
+   "url": "https://portalg37.com.br/divinopolis/passagem-de-onibus-pode-chegar-a-r-830-em-divinopolis-e-decisao-final-esta-nas-maos-da-prefeita-janete-aparecida/",
+   "data": "2026-12-28",
+   "bolso": true
+  },
+  "edicao_de": "2026-12-28",
+  "fatos": [],
+  "previa": "1-d3k20m"
+ },
+ {
+  "endereco": "cameras-com-reconhecimento-facial-e-guarda-vao-a-voto-na-quarta",
+  "publicada": "2026-12-28",
+  "edicao": {
+   "tag": "Câmara",
+   "titulo": "Câmeras com reconhecimento facial e Guarda vão a voto na quarta",
+   "resumo": "A Prefeitura espera a votação dos dois projetos em 30/12. O Divinópolis 360 prevê quase 2 mil câmeras em 837 pontos, com leitura de placas e central 24 horas, além de reforma da iluminação pública.",
+   "angulo": "As câmeras e a iluminação ficariam com uma empresa, em parceria público-privada paga pelo município.",
+   "fonte": "Prefeitura de Divinópolis",
+   "url": "https://www.divinopolis.mg.gov.br/portal/noticias/0/3/29704/mais-cameras-nas-ruas-iluminacao-e-guarda-municipal-divinopolis-podera-dar-um-grande-salto-na-seguranca-publica/",
+   "data": "2026-12-28",
+   "img": "https://www.divinopolis.mg.gov.br/fotos/5406149aabba02786e66fefd3c112802.jpg",
+   "credito": "Prefeitura de Divinópolis"
+  },
+  "edicao_de": "2026-12-28",
+  "situacao": {
+   "projeto": "Divinópolis 360 (câmeras e iluminação)",
+   "texto": "Votação esperada pela Prefeitura para 30/12",
+   "data": "2026-12-28"
+  },
+  "fatos": [],
+  "previa": "1-1myvmsv"
+ },
+ {
+  "endereco": "semaforos-do-centro-serao-desligados-amanha-e-quarta",
+  "publicada": "2026-12-28",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Semáforos do Centro serão desligados amanhã e quarta",
+   "resumo": "Na terça, é no cruzamento da Rua Goiás com a Avenida Getúlio Vargas. Na quarta, na Avenida Primeiro de Junho com a Rua Pernambuco. O serviço começa às 8h30 e pode durar até quatro horas em cada ponto.",
+   "angulo": "Agentes de trânsito vão orientar motoristas e pedestres durante a troca dos equipamentos.",
+   "fonte": "Prefeitura de Divinópolis",
+   "url": "https://www.divinopolis.mg.gov.br/portal/noticias/0/3/29707/prefeitura-moderniza-semaforos-em-dois-cruzamentos-no-centro-de-divinopolis/",
+   "data": "2026-12-28",
+   "img": "https://www.divinopolis.mg.gov.br/fotos/ec5b8c2258edd219ee7a71e782591a35.jpg",
+   "credito": "Prefeitura de Divinópolis"
+  },
+  "edicao_de": "2026-12-28",
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2026-12-29",
+    "texto": "Semáforo da Rua Goiás com a Avenida Getúlio Vargas desligado a partir das 8h30, por até quatro horas. Na quarta, o da Primeiro de Junho com a Pernambuco.",
+    "url": "https://www.divinopolis.mg.gov.br/portal/noticias/0/3/29707/prefeitura-moderniza-semaforos-em-dois-cruzamentos-no-centro-de-divinopolis/"
+   }
+  ],
+  "previa": "1-13p9ndy"
  }
 ]
