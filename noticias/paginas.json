@@ -588,12 +588,12 @@
   "apuracao": {
    "eixo": "Dinheiro público",
    "titulo": "Prefeitura publicou R$ 31,1 milhões em compras, metade em obras",
-   "resumo": "Foram 41 licitações e contratações de 7/11 a 27/12. Asfalto, drenagem e zeladoria das escolas estão entre as maiores.",
+   "resumo": "Foram 41 licitações e contratações de 8/11 a 28/12. Asfalto, drenagem e zeladoria das escolas estão entre as maiores.",
    "porque": "Parte é registro de preço, que funciona como limite de gasto.",
    "doc": "Compras da Prefeitura no PNCP",
    "url": "https://pncp.gov.br/app/editais?q=&orgaos=18291351000164",
    "docs": [],
-   "data": "2026-12-27"
+   "data": "2026-12-28"
   },
   "fatos": [],
   "previa": "1-1sgnydn"
@@ -645,5 +645,138 @@
   "edicao_de": "2026-12-27",
   "fatos": [],
   "previa": "1-nl8n0o"
+ },
+ {
+  "endereco": "limpeza-de-rua-passa-para-as-6h-as-12h-ate-quinta",
+  "publicada": "2026-12-28",
+  "edicao": {
+   "tag": "Prefeitura",
+   "titulo": "Limpeza de rua passa para as 6h às 12h até quinta",
+   "resumo": "A mudança vale de hoje a 31/12 para varrição, capina, poda e drenagem. O objetivo é proteger os trabalhadores do sol. Depois, volta o horário normal.",
+   "angulo": "A jornada menor também encurta o tempo diário de serviço nas ruas.",
+   "fonte": "Prefeitura de Divinópolis",
+   "url": "https://www.divinopolis.mg.gov.br/portal/noticias/0/3/29702/prefeitura-estabelece-horario-especial-para-servicos-urbanos-devido-as-altas-temperaturs/",
+   "data": "2026-12-27",
+   "img": "https://www.divinopolis.mg.gov.br/fotos/df220664b76360260a27a953cede369e.jpg",
+   "credito": "Prefeitura de Divinópolis"
+  },
+  "edicao_de": "2026-12-28",
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2026-12-31",
+    "texto": "Último dia da limpeza de rua no horário reduzido, das 6h às 12h.",
+    "url": "https://www.divinopolis.mg.gov.br/portal/noticias/0/3/29702/prefeitura-estabelece-horario-especial-para-servicos-urbanos-devido-as-altas-temperaturs/"
+   },
+   {
+    "tipo": "prefeitura",
+    "data": "2026-12-27",
+    "texto": "Limpeza de rua só de manhã",
+    "url": "https://www.divinopolis.mg.gov.br/portal/noticias/0/3/29702/prefeitura-estabelece-horario-especial-para-servicos-urbanos-devido-as-altas-temperaturs/"
+   }
+  ],
+  "previa": "1-hvhu8o"
+ },
+ {
+  "endereco": "divinopolis-pode-bater-hoje-o-recorde-de-calor-do-ano",
+  "publicada": "2026-12-28",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Divinópolis pode bater hoje o recorde de calor do ano",
+   "resumo": "O Inmet registrou 36°C no domingo, a mesma marca do Natal e a maior de 2026. A previsão para hoje é de 38°C, sem chuva.",
+   "angulo": "Beber água e evitar o sol no meio do dia são os cuidados básicos, principalmente com idosos e crianças.",
+   "fonte": "Portal MPA",
+   "url": "https://www.sistemampa.com.br/noticias/previsao-do-tempo/apos-divinopolis-ter-dia-mais-quente-do-ano-calor-seguira-nesta-segunda-28/",
+   "data": "2026-12-28"
+  },
+  "edicao_de": "2026-12-28",
+  "fatos": [],
+  "previa": "1-1ut8rur"
+ },
+ {
+  "endereco": "dois-homicidios-em-menos-de-24-horas",
+  "publicada": "2026-12-28",
+  "edicao": {
+   "tag": "Demandas da população",
+   "titulo": "Dois homicídios em menos de 24 horas",
+   "resumo": "Um jovem de 23 anos foi morto no Danilo Passos I na noite de sábado, e um homem no Grajaú na noite de domingo. A PM identificou um suspeito no primeiro caso. Não há confirmação de ligação entre os crimes.",
+   "angulo": "A imprensa local conta 35 homicídios no ano. O número ainda depende da estatística oficial.",
+   "fonte": "Portal G37",
+   "url": "https://portalg37.com.br/policia/homem-e-assassinado-com-mais-de-15-tiros-no-bairro-grajau-e-divinopolis-registra-segundo-homicidio-em-menos-de-24-horas/",
+   "data": "2026-12-27"
+  },
+  "edicao_de": "2026-12-28",
+  "fatos": [],
+  "previa": "1-gmiyic"
+ },
+ {
+  "endereco": "conta-de-esgoto-muda-em-17-bairros",
+  "publicada": "2026-12-28",
+  "edicao": {
+   "bolso": true,
+   "tag": "Serviços e obras",
+   "titulo": "Conta de esgoto muda em 17 bairros",
+   "resumo": "A Copasa começou a tratar o esgoto dessas áreas, e a tarifa passa para outra faixa a partir de dezembro. Estão na lista Vale do Sol, Mangabeiras, Davanuze, Padre Eustáquio e Vila das Roseiras, além de partes do Niterói e do Porto Velho.",
+   "angulo": "Com isso, 53% da população tem esgoto coletado e tratado. A empresa não informou quanto a conta sobe.",
+   "fonte": "Copasa",
+   "url": "https://news.copasa.com.br/copasa-supera-meta-de-2026-e-leva-tratamento-de-esgoto-a-60-mil-moradores-em-divinopolis/",
+   "data": "2026-12-11"
+  },
+  "edicao_de": "2026-12-28",
+  "fatos": [],
+  "previa": "1-aum6j"
+ },
+ {
+  "endereco": "emenda-cria-patrulha-para-mulheres-ameacadas",
+  "publicada": "2026-12-28",
+  "edicao": {
+   "tag": "Câmara",
+   "titulo": "Emenda cria patrulha para mulheres ameaçadas",
+   "resumo": "A vereadora Kell Silva (PV) propõe que a futura Guarda Municipal visite e acompanhe mulheres com medida protetiva. A Patrulha Lilás usaria guardas já previstos, sem criar cargos.",
+   "angulo": "A proposta só anda se o projeto da Guarda for aprovado. A votação é esperada para quarta, dia 30.",
+   "fonte": "BH 24 Horas",
+   "url": "https://bh24horas.com.br/noticias/brasil/emenda-de-kell-silva-propoe-patrulha-lilas-para-reforcar-protecao-a-mulheres-em-divinopolis/",
+   "data": "2026-12-19"
+  },
+  "edicao_de": "2026-12-28",
+  "situacao": {
+   "projeto": "Patrulha Lilás na Guarda (Emenda 77/2026)",
+   "texto": "Apresentada em 14/12; aguarda a votação do projeto da Guarda",
+   "data": "2026-12-19"
+  },
+  "fatos": [],
+  "previa": "1-ghodt2"
+ },
+ {
+  "endereco": "prefeitura-cobra-da-copasa-obra-parada-no-danilo-passos",
+  "publicada": "2026-12-28",
+  "edicao": {
+   "tag": "Demandas da população",
+   "titulo": "Prefeitura cobra da Copasa obra parada no Danilo Passos",
+   "resumo": "A empresa foi notificada em 18/12 por causa de um serviço incompleto na Avenida Antônio Neto, na esquina com a Rua Orion. Segundo a Prefeitura, o local oferece risco a motoristas e pedestres.",
+   "angulo": "A Prefeitura não divulgou prazo para o conserto.",
+   "fonte": "Agora Com Você",
+   "url": "https://agoracomvoce.com.br/noticia/prefeitura-de-divinopolis-cobra-da-copasa-conclusao-de-obra",
+   "data": "2026-12-18"
+  },
+  "edicao_de": "2026-12-28",
+  "fatos": [],
+  "previa": "1-gshyo9"
+ },
+ {
+  "endereco": "morre-a-ex-secretaria-de-educacao-enia-azevedo-de-freitas",
+  "publicada": "2026-12-28",
+  "edicao": {
+   "tag": "Prefeitura",
+   "titulo": "Morre a ex-secretária de Educação Ênia Azevedo de Freitas",
+   "resumo": "Ela tinha 93 anos e comandou a Educação e a Cultura nos anos 1990, no governo de Aristides Salgado. Foi também professora universitária e escritora.",
+   "angulo": "Na gestão dela, a Escola João Severino de Azevedo ganhou sete salas, em 1995.",
+   "fonte": "Portal G37",
+   "url": "https://portalg37.com.br/divinopolis/morre-aos-93-anos-a-educadora-e-ex-secretaria-de-educacao-de-divinopolis-enia-azevedo-de-freitas/",
+   "data": "2026-12-27"
+  },
+  "edicao_de": "2026-12-28",
+  "fatos": [],
+  "previa": "1-1of5vdd"
  }
 ]
