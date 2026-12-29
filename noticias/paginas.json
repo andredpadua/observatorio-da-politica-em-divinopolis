@@ -871,7 +871,8 @@
     "url": "https://www.sistemampa.com.br/noticias/divinopolis/passagem-de-onibus-em-divinopolis-janete/"
    }
   ],
-  "previa": "1-odhv55"
+  "previa": "1-odhv55",
+  "retirada": "auto"
  },
  {
   "endereco": "guarda-municipal-vai-a-voto-amanha-com-36-vagas",
@@ -1004,5 +1005,80 @@
   },
   "fatos": [],
   "previa": "1-14jek46"
+ },
+ {
+  "endereco": "prefeita-rejeita-passagem-de-r-8-30-e-corte-do-onibus-de-domingo",
+  "publicada": "2026-12-29",
+  "edicao": {
+   "tag": "Prefeitura",
+   "titulo": "Prefeita rejeita passagem de R$ 8,30 e corte do ônibus de domingo",
+   "resumo": "Em reunião hoje, as empresas propuseram duas saídas para baixar o valor: receber dinheiro da Prefeitura ou parar os ônibus aos domingos. Janete Aparecida (Avante) recusou as duas e também não vai reduzir o ISS das empresas.",
+   "angulo": "Ela reconhece que algum reajuste será necessário, mas o novo valor não foi definido. Por enquanto, a passagem segue em R$ 6 em dinheiro e R$ 5,50 no cartão.",
+   "fonte": "Prefeitura de Divinópolis",
+   "url": "https://www.divinopolis.mg.gov.br/portal/noticias/0/3/29713/prefeita-janete-rejeita-reajuste-solicitado-pelas-empresas-de-onibus-e-repasse-de-subsidios-ao-consorcio-transoeste/",
+   "data": "2026-12-29",
+   "img": "https://www.divinopolis.mg.gov.br/fotos/c5071c708acb1646c75d48435624c64b.jpg",
+   "credito": "Prefeitura de Divinópolis",
+   "bolso": true
+  },
+  "edicao_de": "2026-12-29",
+  "fatos": [
+   {
+    "tipo": "prefeitura",
+    "data": "2026-12-29",
+    "texto": "Passagem de R$ 8,30 rejeitada",
+    "url": "https://www.divinopolis.mg.gov.br/portal/noticias/0/3/29713/prefeita-janete-rejeita-reajuste-solicitado-pelas-empresas-de-onibus-e-repasse-de-subsidios-ao-consorcio-transoeste/"
+   }
+  ],
+  "previa": "1-oi62h2"
+ },
+ {
+  "endereco": "pre-carnaval-vai-pagar-ate-r-18-mil-por-bloco",
+  "publicada": "2026-12-29",
+  "edicao": {
+   "tag": "Prefeitura",
+   "titulo": "Pré-Carnaval vai pagar até R$ 18 mil por bloco",
+   "resumo": "O edital reserva R$ 82 mil para até sete blocos de rua. A festa é em 30 de janeiro, e as inscrições vão até 5 de janeiro, pela internet ou na Secretaria de Cultura.",
+   "angulo": "Bloco grande precisa de pelo menos 120 percussionistas ao vivo; o pequeno, de 15. O resultado provisório sai em 7 de janeiro.",
+   "fonte": "Prefeitura de Divinópolis",
+   "url": "https://www.divinopolis.mg.gov.br/portal/noticias/0/3/29710/prefeitura-lanca-edital-para-selecao-de-blocos-de-rua-do-pre-carnaval-de-divinopolis-2027/",
+   "data": "2026-12-29",
+   "img": "https://www.divinopolis.mg.gov.br/fotos/8cbf873ca3051f9cd65958f98b6f6b23.jpg",
+   "credito": "Prefeitura de Divinópolis"
+  },
+  "edicao_de": "2026-12-29",
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2027-01-05",
+    "texto": "Último dia de inscrição dos blocos no Pré-Carnaval.",
+    "url": "https://www.divinopolis.mg.gov.br/portal/noticias/0/3/29710/prefeitura-lanca-edital-para-selecao-de-blocos-de-rua-do-pre-carnaval-de-divinopolis-2027/"
+   },
+   {
+    "tipo": "agenda",
+    "data": "2027-01-30",
+    "texto": "Pré-Carnaval de Divinópolis, com até sete blocos de rua.",
+    "url": "https://www.divinopolis.mg.gov.br/portal/noticias/0/3/29710/prefeitura-lanca-edital-para-selecao-de-blocos-de-rua-do-pre-carnaval-de-divinopolis-2027/"
+   }
+  ],
+  "previa": "1-tlgeih"
+ },
+ {
+  "endereco": "servidores-ja-sabem-as-datas-de-pagamento-de-2027",
+  "publicada": "2026-12-29",
+  "edicao": {
+   "tag": "Prefeitura",
+   "titulo": "Servidores já sabem as datas de pagamento de 2027",
+   "resumo": "O salário de janeiro sai em 5 de fevereiro, e o de fevereiro, em 5 de março. O calendário vale também para aposentados e pensionistas.",
+   "angulo": "O pagamento é sempre entre os dias 5 e 7 do mês seguinte. O de dezembro fica para 7 de janeiro de 2028.",
+   "fonte": "Prefeitura de Divinópolis",
+   "url": "https://www.divinopolis.mg.gov.br/portal/noticias/0/3/29711/prefeitura-de-divinopolis-divulga-calendario-anual-de-pagamento-dos-servidores-municipais-para-2027/",
+   "data": "2026-12-29",
+   "img": "https://www.divinopolis.mg.gov.br/fotos/d377d9ddbf382793c58878ed292792a0.jpg",
+   "credito": "Prefeitura de Divinópolis"
+  },
+  "edicao_de": "2026-12-29",
+  "fatos": [],
+  "previa": "1-4aqcqu"
  }
 ]
