@@ -11,7 +11,7 @@ const BOLSO = {
  ],
  "agenda": [
   {"data": "2027-01-04", "rotulo": "4 jan 2027", "evento": "Bancos começam a aceitar o pagamento do IPVA 2027.", "fonte": "SEF-MG", "url": "https://www.fazenda.mg.gov.br/noticias/2026/2026.12.15_IPVA_2027/"},
-  {"data": "2027-02", "rotulo": "fev 2027", "evento": "Novo reajuste da passagem de ônibus, segundo a prefeita Janete Aparecida (Avante). O conselho de trânsito sugeriu R$ 8,30, e falta a decisão da Prefeitura.", "fonte": "Portal MPA", "url": "https://www.sistemampa.com.br/noticias/divinopolis/passaginha-pode-subir-em-2027-janete-aponta-novo-reajuste-para-fevereiro-em-divinopolis/"},
+  {"data": "2027-02", "rotulo": "fev 2027", "evento": "Novo reajuste da passagem de ônibus, segundo a prefeita Janete Aparecida (Avante). O conselho de trânsito sugeriu R$ 8,30. Ela se reúne com as empresas em 29/12 e ainda não marcou data para decidir.", "fonte": "Portal MPA", "url": "https://www.sistemampa.com.br/noticias/divinopolis/passaginha-pode-subir-em-2027-janete-aponta-novo-reajuste-para-fevereiro-em-divinopolis/"},
   {"data": "2027-02-15", "rotulo": "15 fev 2027", "evento": "Começam os vencimentos do IPVA 2027, pelo final da placa, em cota única ou três parcelas.", "fonte": "SEF-MG", "url": "https://www.fazenda.mg.gov.br/noticias/2026/2026.12.15_IPVA_2027/"}
  ],
  "noticias": [
