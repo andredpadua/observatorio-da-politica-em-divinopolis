@@ -1294,5 +1294,153 @@
   "edicao_de": "2026-12-30",
   "fatos": [],
   "previa": "1-1fyl66u"
+ },
+ {
+  "endereco": "nova-mesa-da-camara-toma-posse",
+  "publicada": "2026-12-31",
+  "edicao": {
+   "tag": "Câmara",
+   "titulo": "Nova Mesa da Câmara toma posse",
+   "resumo": "Israel da Farmácia (PP) segue na presidência em 2027 e 2028. Walmir Ribeiro (PL) é o vice, Breno Júnior (Novo) continua como 1º secretário e Washington Moreira (Solidariedade) assume como 2º.",
+   "angulo": "A Mesa organiza a pauta e administra a Câmara. Três dos quatro cargos ficam com partidos diferentes do presidente.",
+   "fonte": "Câmara de Divinópolis",
+   "url": "https://www.divinopolis.mg.leg.br/institucional/noticias/mesa-diretora-eleita-para-o-bienio-2027-2028-e-empossada-nesta-quarta-30",
+   "data": "2026-12-30",
+   "img": "https://www.divinopolis.mg.leg.br/institucional/noticias/mesa-diretora-eleita-para-o-bienio-2027-2028-e-empossada-nesta-quarta-30/image_large",
+   "credito": "Câmara de Divinópolis",
+   "foco": "inteira"
+  },
+  "edicao_de": "2026-12-31",
+  "fatos": [],
+  "previa": "1-2i81jl"
+ },
+ {
+  "endereco": "mais-de-5-mil-esperam-cirurgia-de-olhos-diz-vereador",
+  "publicada": "2026-12-31",
+  "edicao": {
+   "tag": "Demandas da população",
+   "titulo": "Mais de 5 mil esperam cirurgia de olhos, diz vereador",
+   "resumo": "O número é de Rodyson, que defendeu a cessão do prédio no Danilo Passos para oftalmologia. O projeto passou com 11 votos em 30/12.",
+   "angulo": "O atendimento ainda depende de etapas administrativas e não tem data para começar.",
+   "fonte": "DiviNews",
+   "url": "https://divinews.com/2026/12/30/rodyson-cirurgias-oftalmologicas-divinopolis/",
+   "data": "2026-12-30"
+  },
+  "edicao_de": "2026-12-31",
+  "fatos": [],
+  "previa": "1-4ua29v"
+ },
+ {
+  "endereco": "lixo-volta-no-sabado-em-parte-dos-bairros",
+  "publicada": "2026-12-31",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Lixo volta no sábado em parte dos bairros",
+   "resumo": "Não há coleta amanhã. No sábado, dia 2, o caminhão passa onde a coleta é às terças, quintas e sábados. Nos outros bairros, volta na segunda, dia 4.",
+   "angulo": "Quem mora nos bairros de segunda, quarta e sexta deve guardar o lixo em casa até segunda.",
+   "fonte": "Prefeitura de Divinópolis",
+   "url": "https://www.divinopolis.mg.gov.br/portal/noticias/0/3/29721/",
+   "data": "2026-12-30"
+  },
+  "edicao_de": "2026-12-31",
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2027-01-02",
+    "texto": "Coleta de lixo volta nos bairros atendidos às terças, quintas e sábados.",
+    "url": "https://www.divinopolis.mg.gov.br/portal/noticias/0/3/29721/"
+   },
+   {
+    "tipo": "agenda",
+    "data": "2027-01-04",
+    "texto": "Coleta de lixo volta nos bairros atendidos às segundas, quartas e sextas. Lojas abrem ao meio-dia.",
+    "url": "https://www.divinopolis.mg.gov.br/portal/noticias/0/3/29721/"
+   },
+   {
+    "tipo": "prefeitura",
+    "data": "2026-12-30",
+    "texto": "Coleta de lixo no Ano-Novo",
+    "url": "https://www.divinopolis.mg.gov.br/portal/noticias/0/3/29721/"
+   }
+  ],
+  "previa": "1-zpg5ce"
+ },
+ {
+  "endereco": "lojas-abrem-hoje-ate-as-19h",
+  "publicada": "2026-12-31",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Lojas abrem hoje até as 19h",
+   "resumo": "O comércio fecha amanhã, funciona no sábado e, na segunda, só abre ao meio-dia. Supermercados e shoppings têm horário próprio.",
+   "angulo": "O acordo é por adesão, então vale confirmar com a loja antes de sair.",
+   "fonte": "Jornal Agora",
+   "url": "https://agoracomvoce.com.br/noticia/comercio-tera-horario-especial-ate-o-inicio-de-janeiro-em-divinopolis",
+   "data": "2026-12-22"
+  },
+  "edicao_de": "2026-12-31",
+  "fatos": [],
+  "previa": "1-ngovx"
+ },
+ {
+  "endereco": "servidores-e-aposentados-ja-sabem-quando-recebem-em-2027",
+  "publicada": "2026-12-31",
+  "edicao": {
+   "tag": "Prefeitura",
+   "titulo": "Servidores e aposentados já sabem quando recebem em 2027",
+   "resumo": "O pagamento sai entre os dias 5 e 7 do mês seguinte. O de janeiro cai em 5 de fevereiro.",
+   "angulo": "O calendário vale para servidores da ativa e para aposentados e pensionistas do Diviprev.",
+   "fonte": "Portal G37",
+   "url": "https://portalg37.com.br/divinopolis/divinopolis-divulga-calendario-de-pagamento-dos-servidores-municipais-aposentados-e-pensionistas-para-2027/",
+   "data": "2026-12-30"
+  },
+  "edicao_de": "2026-12-31",
+  "fatos": [
+   {
+    "tipo": "prefeitura",
+    "data": "2026-12-30",
+    "texto": "Pagamento dos servidores",
+    "url": "https://portalg37.com.br/divinopolis/divinopolis-divulga-calendario-de-pagamento-dos-servidores-municipais-aposentados-e-pensionistas-para-2027/"
+   }
+  ],
+  "previa": "1-y1te5a"
+ },
+ {
+  "endereco": "alerta-vermelho-de-calor-vai-ate-sabado-a-noite",
+  "publicada": "2026-12-31",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Alerta vermelho de calor vai até sábado à noite",
+   "resumo": "O Inmet prorrogou o aviso, que terminaria ontem, até as 23h59 de 2 de janeiro. A temperatura deve começar a cair no domingo, com a volta da chuva.",
+   "angulo": "O calor é perigoso para idosos, crianças e quem trabalha na rua. Tontura, náusea e dor de cabeça forte pedem atendimento.",
+   "fonte": "O Tempo",
+   "url": "https://www.otempo.com.br/cidades/2026/12/30/inmet-estende-alerta-de-onda-de-calor-em-minas-e-estado-pode-ter-sete-dias-de-temperaturas-extremas",
+   "data": "2026-12-30"
+  },
+  "edicao_de": "2026-12-31",
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2027-01-02",
+    "texto": "Fim previsto do alerta vermelho de calor, às 23h59.",
+    "url": "https://www.otempo.com.br/cidades/2026/12/30/inmet-estende-alerta-de-onda-de-calor-em-minas-e-estado-pode-ter-sete-dias-de-temperaturas-extremas"
+   }
+  ],
+  "previa": "1-5ho3hr"
+ },
+ {
+  "endereco": "prefeitura-publicou-r-32-4-milhoes-em-compras-quase-metade",
+  "publicada": "2026-12-31",
+  "apuracao": {
+   "eixo": "Dinheiro público",
+   "titulo": "Prefeitura publicou R$ 32,4 milhões em compras, quase metade em obras",
+   "resumo": "Foram 41 licitações e contratações de 11/11 a 31/12. Asfalto, drenagem e zeladoria das escolas estão entre as maiores.",
+   "porque": "Parte é registro de preço, que funciona como limite de gasto.",
+   "doc": "Compras da Prefeitura no PNCP",
+   "url": "https://pncp.gov.br/app/editais?q=&orgaos=18291351000164",
+   "docs": [],
+   "data": "2026-12-31"
+  },
+  "fatos": [],
+  "previa": "1-1txnic"
  }
 ]
