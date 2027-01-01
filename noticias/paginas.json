@@ -1458,5 +1458,105 @@
   "edicao_de": "2026-12-31",
   "fatos": [],
   "previa": "1-1j0dq9v"
+ },
+ {
+  "endereco": "sete-cargos-de-confianca-mudam-de-maos-na-virada-do-ano",
+  "publicada": "2027-01-01",
+  "edicao": {
+   "tag": "Prefeitura",
+   "titulo": "Sete cargos de confiança mudam de mãos na virada do ano",
+   "resumo": "Gabriel Vivas deixa a Fazenda, e Diogo Andrade Vieira, a Controladoria-Geral, os dois em 4 de janeiro. A diretoria de Saneamento e duas assessorias especiais vagaram ontem. A prefeita Janete Aparecida (Avante) apresenta a nova equipe na segunda, às 8h.",
+   "angulo": "Angélica Fernandes, gerente de Controle Financeiro, deve assumir a Fazenda, segundo o portal. Falta o nome de quem vai comandar a Controladoria, que fiscaliza as contas por dentro.",
+   "fonte": "Portal MPA",
+   "url": "https://www.sistemampa.com.br/noticias/politica/novo-secretariado-de-divinopolis/",
+   "data": "2027-01-01"
+  },
+  "edicao_de": "2027-01-01",
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2027-01-04",
+    "texto": "Prefeita apresenta o novo secretariado, às 8h, no Centro Administrativo.",
+    "url": "https://www.sistemampa.com.br/noticias/politica/novo-secretariado-de-divinopolis/"
+   },
+   {
+    "tipo": "prefeitura",
+    "data": "2027-01-01",
+    "texto": "Sete exonerações",
+    "url": "https://www.sistemampa.com.br/noticias/politica/novo-secretariado-de-divinopolis/"
+   }
+  ],
+  "previa": "1-1d8z5ik"
+ },
+ {
+  "endereco": "creche-no-serra-verde-tera-cobertura-impermeabilizada",
+  "publicada": "2027-01-01",
+  "edicao": {
+   "tag": "Dinheiro público",
+   "titulo": "Creche no Serra Verde terá cobertura impermeabilizada",
+   "resumo": "A obra na creche São Tarcísio, na Avenida das Garças, pode custar até R$ 469,6 mil. As empresas têm até 20 de janeiro para enviar propostas.",
+   "angulo": "O valor é o teto do edital, e a disputa pode baixar o preço.",
+   "fonte": "PNCP",
+   "url": "https://pncp.gov.br/app/editais/18291351000164/2026/347",
+   "data": "2026-12-29"
+  },
+  "edicao_de": "2027-01-01",
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2027-01-20",
+    "texto": "Fim do prazo das propostas para a cobertura da creche São Tarcísio, às 9h.",
+    "url": "https://pncp.gov.br/app/editais/18291351000164/2026/347"
+   }
+  ],
+  "previa": "1-nktrgg"
+ },
+ {
+  "endereco": "israel-se-diz-quase-governista-no-novo-mandato",
+  "publicada": "2027-01-01",
+  "edicao": {
+   "tag": "Câmara",
+   "titulo": "Israel se diz \"quase governista\" no novo mandato",
+   "resumo": "O presidente da Câmara promete manter com a prefeita o diálogo que tinha com o ex-prefeito Gleidson Azevedo. Ele criticou colegas que buscam curtidas nas redes, sem citar nomes.",
+   "angulo": "A Câmara também fiscaliza a Prefeitura. Os pedidos de informação e as votações de 2027 vão mostrar até onde vai essa proximidade.",
+   "fonte": "DiviNews",
+   "url": "https://divinews.com/2026/12/30/reeleito-presidente-da-camara-israel-defende-dialogo-com-janete-e-critica-busca-por-likes/",
+   "data": "2026-12-30"
+  },
+  "edicao_de": "2027-01-01",
+  "fatos": [],
+  "previa": "1-1bvproq"
+ },
+ {
+  "endereco": "calor-segue-ate-amanha-e-a-chuva-pode-vir-no-domingo",
+  "publicada": "2027-01-01",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Calor segue até amanhã, e a chuva pode vir no domingo",
+   "resumo": "O alerta vermelho do Inmet termina no sábado à noite. No domingo, há previsão de pancadas no Oeste de Minas.",
+   "angulo": "A chuva pode trazer raios, vento forte e granizo. Em emergência, ligue 199, da Defesa Civil.",
+   "fonte": "O Tempo",
+   "url": "https://www.otempo.com.br/cidades/2027/1/1/chuva-deve-voltar-hoje-em-mg-veja-previsao-do-tempo-para-esta-sexta",
+   "data": "2027-01-01"
+  },
+  "edicao_de": "2027-01-01",
+  "fatos": [],
+  "previa": "1-gmp2m1"
+ },
+ {
+  "endereco": "prefeitura-publicou-r-30-3-milhoes-em-compras-metade-em-obras",
+  "publicada": "2027-01-01",
+  "apuracao": {
+   "eixo": "Dinheiro público",
+   "titulo": "Prefeitura publicou R$ 30,3 milhões em compras, metade em obras",
+   "resumo": "Foram 39 licitações e contratações de 12/11 a 1º/1. Asfalto, drenagem e zeladoria das escolas estão entre as maiores.",
+   "porque": "Parte é registro de preço, que funciona como limite de gasto.",
+   "doc": "Compras da Prefeitura no PNCP",
+   "url": "https://pncp.gov.br/app/editais?q=&orgaos=18291351000164",
+   "docs": [],
+   "data": "2027-01-01"
+  },
+  "fatos": [],
+  "previa": "1-11hrk5a"
  }
 ]
