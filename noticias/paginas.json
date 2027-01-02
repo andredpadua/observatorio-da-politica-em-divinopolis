@@ -1574,5 +1574,99 @@
   "edicao_de": "2027-01-01",
   "fatos": [],
   "previa": "1-1f9w48b"
+ },
+ {
+  "endereco": "cameras-e-iluminacao-ate-r-1-83-milhao-por-mes-durante-25-anos",
+  "publicada": "2027-01-02",
+  "edicao": {
+   "tag": "Dinheiro público",
+   "titulo": "Câmeras e iluminação: até R$ 1,83 milhão por mês durante 25 anos",
+   "resumo": "É o teto do pagamento mensal à empresa que vencer a licitação. O plano prevê R$ 159,5 milhões em investimentos e R$ 260,1 milhões em operação. O dinheiro sai principalmente da taxa de iluminação pública.",
+   "angulo": "Sem reajuste, 300 meses no teto somam R$ 547,5 milhões. Falta publicar o edital, e as câmeras ainda não têm data para funcionar.",
+   "fonte": "Portal G37",
+   "url": "https://portalg37.com.br/divinopolis/camara-aprova-projeto-que-preve-1-778-cameras-de-seguranca-viaturas-drones-e-monitoramento-24-horas-em-divinopolis/",
+   "data": "2026-12-31"
+  },
+  "edicao_de": "2027-01-02",
+  "fatos": [
+   {
+    "tipo": "prefeitura",
+    "data": "2026-12-31",
+    "texto": "Custo do Divinópolis 360",
+    "url": "https://portalg37.com.br/divinopolis/camara-aprova-projeto-que-preve-1-778-cameras-de-seguranca-viaturas-drones-e-monitoramento-24-horas-em-divinopolis/"
+   }
+  ],
+  "previa": "1-11ptsuz"
+ },
+ {
+  "endereco": "reconhecimento-facial-so-depois-de-estudo-de-impacto",
+  "publicada": "2027-01-02",
+  "edicao": {
+   "tag": "Câmara",
+   "titulo": "Reconhecimento facial só depois de estudo de impacto",
+   "resumo": "O projeto exige um relatório antes do uso da tecnologia, que também lê placas de carros, e proíbe repassar os dados para fins comerciais. Estão previstas 1.778 câmeras em 837 pontos.",
+   "angulo": "A consulta pública, encerrada em 17/12, recebeu sete contribuições de empresas e organizações. A Fipe ainda vai analisá-las.",
+   "fonte": "Portal G37",
+   "url": "https://portalg37.com.br/divinopolis/camara-aprova-projeto-que-preve-1-778-cameras-de-seguranca-viaturas-drones-e-monitoramento-24-horas-em-divinopolis/#facial",
+   "data": "2026-12-31"
+  },
+  "edicao_de": "2027-01-02",
+  "fatos": [],
+  "previa": "1-1esnxu9"
+ },
+ {
+  "endereco": "mg-050-deve-ter-pico-de-volta-amanha-das-12h-as-21h",
+  "publicada": "2027-01-02",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "MG-050 deve ter pico de volta amanhã, das 12h às 21h",
+   "resumo": "A concessionária espera 55,5 mil veículos no domingo em toda a concessão. As obras ficam suspensas nesse dia.",
+   "angulo": "Há base de atendimento 24 horas em Divinópolis, no km 130, com banheiro, água e estacionamento.",
+   "fonte": "Piumhi Notícias",
+   "url": "https://www.piumhinoticias.com/2026/12/via-nascentes-monta-operacao-especial-e.html",
+   "data": "2026-12-29"
+  },
+  "edicao_de": "2027-01-02",
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2027-01-03",
+    "texto": "Pico da volta do feriado na MG-050, das 12h às 21h.",
+    "url": "https://www.piumhinoticias.com/2026/12/via-nascentes-monta-operacao-especial-e.html"
+   }
+  ],
+  "previa": "1-ked4g9"
+ },
+ {
+  "endereco": "chuva-pode-voltar-hoje-ao-oeste-de-minas",
+  "publicada": "2027-01-02",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Chuva pode voltar hoje ao Oeste de Minas",
+   "resumo": "A previsão é de 10 a 20 milímetros na região, com máxima entre 33°C e 36°C. Há risco de raios e rajadas de vento na parte oeste.",
+   "angulo": "O alerta de calor do Inmet em vigor hoje já não inclui Minas.",
+   "fonte": "Metrópoles",
+   "url": "https://www.metropoles.com/minas-gerais/mg-tera-sabado-de-calor-de-ate-40c-e-risco-de-tempestades",
+   "data": "2027-01-02"
+  },
+  "edicao_de": "2027-01-02",
+  "fatos": [],
+  "previa": "1-1svlj7v"
+ },
+ {
+  "endereco": "prefeitura-publicou-r-28-9-milhoes-em-compras-metade-em-obras",
+  "publicada": "2027-01-02",
+  "apuracao": {
+   "eixo": "Dinheiro público",
+   "titulo": "Prefeitura publicou R$ 28,9 milhões em compras, metade em obras",
+   "resumo": "Foram 36 licitações e contratações de 13/11 a 2/1. Asfalto, drenagem e zeladoria das escolas estão entre as maiores.",
+   "porque": "Parte é registro de preço, que funciona como limite de gasto.",
+   "doc": "Compras da Prefeitura no PNCP",
+   "url": "https://pncp.gov.br/app/editais?q=&orgaos=18291351000164",
+   "docs": [],
+   "data": "2027-01-02"
+  },
+  "fatos": [],
+  "previa": "1-1rykxud"
  }
 ]
